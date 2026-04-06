@@ -1,0 +1,29 @@
+Altium Designer Pick and Place Locations
+D:\Design_PCB_Altium\Project1\Project Outputs for Project1\Pick Place for PCB1.1.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       01/03/26
+Time:       08:44
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+Designator Comment  Layer    Footprint Center-X(mm) Center-Y(mm) Rotation Description                       
+SW2        SW       TopLayer SW2       66.6750      75.9460      90       "Switch button 2 pin"             
+BT1        "PIN 3V" TopLayer PIN3V     76.7080      54.2290      0        "Battery 3VDC"                    
+SW1        SW       TopLayer SW2       77.2160      75.9460      90       "Switch button 2 pin"             
+R1         100k     TopLayer R1/4W     90.9320      75.8190      90       "Resistor 1/4W"                   
+R2         100k     TopLayer R1/4W     95.1230      75.6920      90       "Resistor 1/4W"                   
+Q2         C2383    TopLayer QTO-92    99.0600      54.7370      90       "P 600mW, ECB"                    
+R3         100k     TopLayer R1/4W     99.1870      75.8190      90       "Resistor 1/4W"                   
+R5         100k     TopLayer R1/4W     103.3780     64.3890      180      "Resistor 1/4W"                   
+R4         100k     TopLayer R1/4W     103.7590     75.6920      90       "Resistor 1/4W"                   
+LED3       LED      TopLayer LED-3     105.6640     46.1010      180      "LED Single colour Green and Red" 
+Q1         C2383    TopLayer QTO-92    111.1250     54.6100      90       "P 600mW, ECB"                    
+LED1       LED      TopLayer LED-3     115.3160     77.4700      0        "LED Single colour Green and Red" 
+LED4       LED      TopLayer LED-3     118.7450     45.8470      180      "LED Single colour Green and Red" 
+LED2       LED      TopLayer LED-3     121.2850     77.4700      0        "LED Single colour Green and Red" 
+C2         10uF     TopLayer CP1/2     123.3170     61.9760      270      "Cap P  0,1uF < 22uF , 16 - 50V"  
+C1         10uF     TopLayer CP1/2     123.3170     54.4830      90       "Cap P  0,1uF < 22uF , 16 - 50V"  
